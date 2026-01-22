@@ -1,0 +1,221 @@
+*{
+    font-family: arial;
+    margin:0;
+    border: border-box;
+}
+
+.navbar{
+    background-color:white;
+    color: #222222;
+    height:70px;
+    display:flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 0px;
+    border-bottom: 2px solid #e0e0e0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.navlogo{
+   height: 50px;
+   width:100px;
+}
+
+.logo{
+    background-image: url("titan_img.webp");
+    background-size:contain;
+    background-repeat: no-repeat;
+    height:100px;
+    width:124px;
+    margin-top: 12px;
+}
+
+.nav-search i{
+    height: 18px;
+    width: 18px;
+    margin-left:7px;
+}
+
+.search{
+    width:94.5%;
+}
+
+.nav-search{
+    border:1px solid rgb(113, 110, 110);
+    height:30px;
+    display:flex;
+    align-items: center;
+    width: 70%;
+   padding: 1.3px;
+}
+
+.search{
+    border:transparent;
+}
+
+.icons i{
+    font-size: 20px;
+    margin-left: 20px;
+    margin-top: 5px;
+}
+
+.panel1{
+    margin-top:95px;
+    height: 55px;
+    display: flex;
+    justify-content: space-evenly;
+   
+}
+
+.panel2{
+    background-color: rgba(244, 228, 207,0.5);
+    height: 25px;
+    display: flex;
+    font-size: 17px;
+    align-items: center;
+    padding-left: 50px;
+}
+
+.panel2 p{
+    font-size: 10px;
+    padding-left: 10px;
+}
+
+.panel3{
+    height: 55px;
+    display: flex;
+    align-items: center;
+    margin-top: 5px;
+    margin-left: 50px;
+}
+
+.text1{
+    color: rgba(74, 73, 79, 0.4);
+}
+
+.hero{
+    height: 215px;
+    background-image: url("https://www.titan.co.in/on/demandware.static/-/Library-Sites-TitanSharedLibrary/default/dw80e6ae39/images/PLP/BestSellers_Sept_PLP_D.jpg");
+    display: flex;
+    background-size: cover;
+}
+
+.fixed-img{
+    width:40px;
+    height: 293px;
+    background-color: rgb(21, 21, 21);
+    position: fixed;
+    right:0px;
+    top:230px;
+    color: whitesmoke;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    writing-mode:vertical-lr;
+}
+
+.panel4{
+    margin-top: 20px;
+    height: 85px;
+    background-color: rgba(244, 228, 207,0.5);
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding-left: 25px;
+    padding-right: 25px;
+}
+
+.box{
+    width: 110px;
+    height: 35px;
+    text-align: center;
+    font-size: 15px;
+}
+
+button{
+    background-color: white;
+    color: black;
+    height: 40.2px;
+    width: 250px;
+}
+
+.one{
+    width:250px;
+}
+
+.button-two{
+    width: 350px;
+}
+
+.panel5{
+    display: flex;
+    margin-top: 20px;
+    padding: 32px;
+}
+
+.watch{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    padding: 20px;
+}
+
+.panel5 h2{
+    color: rgb(5, 5, 5);
+}
+
+.img{
+    height: 300px;
+    width: 300px;
+    background-size: contain;
+    margin: 30px;;
+}
+
+.watch i{
+    padding-left: 10px;
+    padding-top: 20px;
+    font-size: 20px;
+}
+
+.img p{
+    padding-left: 13px;
+    padding-top: 230px;
+    color:rgb(0, 7, 14);
+}
+
+.foot{
+    display:flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: black;
+    color: white;
+    height: 330px;
+}
+
+ul a {
+    display: block;
+    color: #dddddd;
+    padding: 8px;
+    font-size: 13px;
+}
+
+ul p{
+    display: block;
+    color: white;
+    padding:8px ;
+}
+
+.last{
+    height: 40px;
+    background-color:#222222;
+    color: #dddddd;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    padding-right: 15px;
+    font-size: 13px;
+}
